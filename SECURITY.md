@@ -2,36 +2,21 @@
 
 ## Overview
 
-IBM takes the security of its open-source projects seriously. This policy explains **how to report vulnerabilities to IBM**, **how we coordinate disclosure**, and **what reporters and users can expect**.
-
-## Security Vulnerability Reporting
-
 > [!IMPORTANT]
-> **Please do not report security vulnerabilities through public GitHub issues.**
+> **This repository is not maintained**.
 
-To ensure prompt and secure handling, report vulnerabilities to **IBM's Product Security Incident Response Team (PSIRT)** through the [IBM Vulnerability Disclosure Program on HackerOne](https://hackerone.com/ibm?type=team). This is the **preferred and fastest** reporting method.
+It is provided "as-is", without warranties or guarantees. Use it at your own risk. IBM does not monitor or remediate security issues in this repository.
 
-Alternatively, you may submit a report by email or through the anonymous reporting form, in accordance with the guidelines provided on the [IBM Security Vulnerability Management pages](https://www.ibm.com/trust/security-vulnerability-management).
+## Reporting
 
-> [!TIP]
-> Due to the overwhelming amount of reports we receive, there can be a delay. Please be patient, and the PSIRT team will reach out to you as soon as they can.
+Do not submit vulnerability reports for this repository. Issues, pull requests, or security reports will neither be triaged nor addressed.
 
-## What to include
+## Risk Notice
 
-- Affected component/version, commit(s), PoC (if available), impact, and environment.
-- Suggested remediation or workaround (optional).
-- If you need encrypted mail, use IBM's PGP key available on the [IBM Security Vulnerability Management page](https://www.ibm.com/trust/security-vulnerability-management).
+This repository may contain vulnerabilities and may depend on outdated third-party components.
 
-## Coordinated Disclosure
+Consumers should perform their own risk assessment and testing, including dependency scanning and SBOM generation (SPDX/CycloneDX).
 
-We collaborate privately to validate and fix; then publish an **IBM Security Advisory** (and CVE where appropriate) with patched releases and mitigation notes. If the issue spans multiple ecosystems/vendors, we may follow **multi-party coordination** practices (FIRST/CERT/CISA VINCE).
+## License & Warranty
 
-## Versioning, Releases & Backports
-
-We ship patched releases and note whether **backports** are feasible.
-
-If a breaking change is required, we provide mitigations/workarounds in the advisory.
-
-## Contact
-
-For non-security questions, use normal issue templates. For **security**, use the [IBM Vulnerability Disclosure Program on HackerOne](https://hackerone.com/ibm?type=team) noted above.
+This repository license governs permissible use. There is no support, no patches, and no coordinated disclosure process for this repo.
